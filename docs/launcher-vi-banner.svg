@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">Launcher VI — 5.3.4 Beta</title>
+<defs><linearGradient id="bg"><stop stop-color="#11121b"/><stop offset="1" stop-color="#44263b"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe2a6"/><stop offset="1" stop-color="#e9747f"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="26"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<circle cx="954" cy="158" r="118" fill="url(#sun)" opacity=".91"/>
+<path d="M651 291v-43h29v-57h44v42h22v-93h45v82h21v-42h35v58h21v-51h37v39h25v-75h36v95h29v-57h39v-66h47v109h19v-51h37v43h63v119H650Z" fill="#282137"/>
+<path d="M623 300h80v-31h43v-42h26v59h45v-14h28v-43h25v47h45v-56h33v49h52v-38h26v47h51v-21h56v47h67v36H623Z" fill="#181621"/>
+<path d="M0 308h1200v32H0Z" fill="#101019" opacity=".8"/>
+<path d="M69 56h55" stroke="#efac75" stroke-width="4" stroke-linecap="round"/>
+<text x="69" y="106" fill="#f3a879" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">WINDOWS X64 / OFFLINE</text>
+<text x="66" y="211" fill="#fff8f1" font-family="Segoe UI,Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-2">Launcher<tspan fill="#ffb483"> VI</tspan></text>
+<rect x="70" y="245" width="146" height="38" rx="19" fill="#f5ab7d"/>
+<text x="143" y="270" text-anchor="middle" fill="#24172b" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1">5.3.4 BETA</text>
+</g><rect x="1" y="1" width="1198" height="338" rx="26" fill="none" stroke="#ad6b77" opacity=".72"/>
+</svg>
