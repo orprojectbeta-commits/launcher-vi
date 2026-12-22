@@ -21,7 +21,7 @@ Launcher VI воссоздаёт опыт настольного игровог�
 
 **Статус: разработка 0.6.0**
 
-Скачайте файл **launcher-vi.exe** из раздела [0.5.9(https://github.com/orprojectbeta-commits/launcher-vi/releases/tag/v0.5.9) и откройте его на 64-битной Windows. Исходники лаунчера не входят в пререлиз.
+Скачайте файл **launcher-vi.exe** из раздела [0.5.9](https://github.com/orprojectbeta-commits/launcher-vi/releases/tag/v0.5.9) и откройте его на 64-битной Windows. Исходники лаунчера не входят в пререлиз.
 
 ## Обратная связь
 
