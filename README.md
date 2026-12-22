@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Игровая библиотека в одном окне.</strong><br>
-  Интерактивный офлайн-прототип для Windows x64.
+  Интерактивный прототип для Windows x64.
 </p>
 
 <p align="center">
