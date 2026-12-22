@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/launcher-vi-banner.svg" alt="Launcher VI — 5.3.4 Beta" width="100%">
+  <img src="docs/launcher-vi-banner.png" alt="Launcher VI — 5.3.4 Beta" width="100%">
 </p>
 
 <p align="center">
